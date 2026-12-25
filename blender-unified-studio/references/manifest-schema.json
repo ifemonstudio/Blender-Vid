@@ -1,0 +1,61 @@
+{
+  "mode": "cinema | map_diorama | clockwork_map",
+  "project_name": "string",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "duration_seconds": 15,
+  "render_engine": "BLENDER_EEVEE",
+  "lighting": {
+    "preset": "sci_fi_rim | daylight_diorama | golden_hour_raking",
+    "sun_elevation_deg": 18,
+    "bloom_intensity": 0.15
+  },
+  "camera": {
+    "style": "one_take_orbit | map_flythrough | clockwork_sweep",
+    "focal_length_mm": 35,
+    "keyframes": [
+      {
+        "frame": 1,
+        "location": [
+          0,
+          -12,
+          6
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 450,
+        "location": [
+          6,
+          -4,
+          3
+        ],
+        "target": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "geo_data": {
+    "geojson_path": "optional/path/to/borders.geojson",
+    "elevation_scale": 1.0,
+    "landmarks": []
+  },
+  "titles": {
+    "primary": "Main Title",
+    "secondary": "Subtitle / Native Script"
+  },
+  "audio": {
+    "music_path": "optional/path/to/score.wav",
+    "climax_second": 10.0
+  }
+}
